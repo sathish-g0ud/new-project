@@ -1,0 +1,90 @@
+/* Reset & Body Styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Calculator Container */
+.calculator {
+    background: #2d2d2d;
+    padding: 25px 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    width: 340px;
+}
+
+/* Display Styling */
+#display {
+    width: 100%;
+    height: 70px;
+    font-size: 32px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: right;
+    background: #1e1e1e;
+    color: #ffffff;
+}
+
+/* Button Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Button Styling */
+button {
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background-color: #3e3e3e;
+    color: #f1f1f1;
+}
+
+/* Hover Effects */
+button:hover {
+    background-color: #5c5c5c;
+    transform: scale(1.05);
+}
+
+/* Active Effects */
+button:active {
+    background-color: #777;
+    transform: scale(0.98);
+}
+
+/* Special Buttons */
+button:nth-child(1),  /* Clear (C) */
+button:nth-child(4) { /* DEL */
+    background-color: #ff4d4d;
+    color: white;
+}
+
+button:nth-child(1):hover,
+button:nth-child(4):hover {
+    background-color: #e60000;
+}
+
+button:nth-child(16) { /* = */
+    background-color: #00cc99;
+    color: #fff;
+}
+
+button:nth-child(16):hover {
+    background-color: #00997a;
+}
